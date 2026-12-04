@@ -1,0 +1,41 @@
+# run 47281955091, attempt 1: https://github.com/oharu121/license-gate-sandbox/actions/runs/47281955091/attempts/1
+Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {8b60ae95-7838-4f97-bcd6-8205074193cc}
+Region: centralus
+Cloud: Azure
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261129.15.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/dependency-review-action@v5.0.1' (SHA:bbc44d14a204704ccc493733616cd1e93a0321ec)
+Complete job name: dependency-review
+##[group]Run actions/dependency-review-action@v5.0.1
+with:
+  fail-on-scopes: runtime, development, unknown
+  allow-licenses: MIT, MIT-0, ISC, BSD-2-Clause, BSD-3-Clause, Apache-2.0, 0BSD, Zlib, Unlicense, CC0-1.0, CC-BY-4.0, BlueOak-1.0.0, Python-2.0
+  repo-token: ***
+##[endgroup]
+##[error]Forbidden - https://docs.github.com/rest/dependency-graph/dependency-review#get-a-diff-of-the-dependencies-between-commits
+Cleaning up orphan processes

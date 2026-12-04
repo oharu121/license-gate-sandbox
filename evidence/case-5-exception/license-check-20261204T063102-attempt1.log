@@ -1,0 +1,245 @@
+# run 47281929474, attempt 1: https://github.com/oharu121/license-gate-sandbox/actions/runs/47281929474/attempts/1
+Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {afd858f9-4b2e-48a0-ae76-6e6c8e1b42e9}
+Region: eastus2
+Cloud: Azure
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261129.15.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v7.0.1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Download action repository 'pnpm/action-setup@v6.1.1' (SHA:73e46992e05b19abd31f2f3c20e0e7370d762115)
+Download action repository 'actions/setup-node@v7.2.0' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+Complete job name: license-check
+##[group]Run actions/checkout@v7.0.1
+with:
+  repository: oharu121/license-gate-sandbox
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: oharu121/license-gate-sandbox
+##[group]Getting Git version info
+Working directory is '/home/runner/work/license-gate-sandbox/license-gate-sandbox'
+[command]/usr/bin/git version
+git version 2.56.1
+##[endgroup]
+Temporarily overriding HOME='/home/runner/work/_temp/bedf8c27-3a52-4cf5-9b4c-057796b8c473' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/license-gate-sandbox/license-gate-sandbox
+Deleting the contents of '/home/runner/work/license-gate-sandbox/license-gate-sandbox'
+##[group]Determining repository object format
+##[endgroup]
+##[group]Initializing the repository
+[command]/usr/bin/git init /home/runner/work/license-gate-sandbox/license-gate-sandbox
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/license-gate-sandbox/license-gate-sandbox/.git/
+[command]/usr/bin/git remote add origin https://github.com/oharu121/license-gate-sandbox
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/usr/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+Removing SSH command configuration
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Removing HTTP extra header
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Removing includeIf entries pointing to credentials config files
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/license-gate-sandbox/license-gate-sandbox/.git.path /home/runner/work/_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config
+[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/license-gate-sandbox/license-gate-sandbox/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config
+[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config
+[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config
+##[endgroup]
+##[group]Fetching the repository
+[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3f53ed02a2e2c9b3ac447f7d8a7ef175391d5d62:refs/remotes/pull/5/merge
+From https://github.com/oharu121/license-gate-sandbox
+ * [new ref]         3f53ed02a2e2c9b3ac447f7d8a7ef175391d5d62 -> pull/5/merge
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/usr/bin/git sparse-checkout disable
+[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/usr/bin/git checkout --progress --force refs/remotes/pull/5/merge
+Note: switching to 'refs/remotes/pull/5/merge'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 3f53ed0 Merge 17411ec23bb25be41807f495e3d4069b4cf003ba into 1e267b9c92dc90b41e39343eb32d721f1a0751e2
+##[endgroup]
+[command]/usr/bin/git log -1 --format=%H
+3f53ed02a2e2c9b3ac447f7d8a7ef175391d5d62
+##[group]Run pnpm/action-setup@v6.1.1
+with:
+  dest: ~/setup-pnpm
+  run_install: null
+  cache: false
+  cache_dependency_path: pnpm-lock.yaml
+  package_json_file: package.json
+  standalone: false
+##[endgroup]
+##[group]Running self-installer...
+
+added 2 packages, and audited 3 packages in 3s
+
+found 0 vulnerabilities
+Checking for updates...
+Switching pnpm from v12.17.0 to v12.10.1...
+Downloading @pnpm/exe.linux-x64@12.10.1: 0.00 B/23.44 MB
+Packages are copied from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/runner/setup-pnpm/node_modules/.bin/store/v11
+  Virtual store is at:             node_modules/.bin/global/v11/992-18edf93df40b98f8-0/node_modules/.pnpm
+.../global/v11/992-18edf93df40b98f8-0    | Progress: resolved 2, reused 0, downloaded 2, added 2, done
+Successfully updated pnpm to v12.10.1
+##[endgroup]
+Installation Completed!
+##[group]Run actions/setup-node@v7.2.0
+with:
+  node-version: 24
+  check-latest: false
+  allow-alpha: false
+  token: ***
+  package-manager-cache: true
+env:
+  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin
+##[endgroup]
+Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+##[group]Environment details
+node: v24.22.3
+npm: 11.19.1
+yarn: 1.22.22
+##[endgroup]
+##[group]Run pnpm install --frozen-lockfile --ignore-scripts
+pnpm install --frozen-lockfile --ignore-scripts
+shell: /usr/bin/bash -e {0}
+env:
+  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin
+##[endgroup]
+Scope: all 2 workspace projects
+? Verifying lockfile against supply-chain policies (20 entries)...
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/runner/setup-pnpm/node_modules/.bin/store/v11
+  Virtual store is at:             node_modules/.pnpm
+✓ Lockfile passes supply-chain policies (20 entries in 193ms)
+Lockfile is up to date, resolution step is skipped
+Packages: +20
+++++++++++++++++++++
+Progress: resolved 20, reused 0, downloaded 20, added 20, done
+
+dependencies:
++ ffmpeg-static 5.3.0
+
+Done in 215ms using pnpm v12.10.1
+##[group]Run pnpm check:licenses
+pnpm check:licenses
+shell: /usr/bin/bash -e {0}
+env:
+  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin
+##[endgroup]
+$ node scripts/license-check.ts
+Allowed by exception (1):
+  ffmpeg-static@5.3.0 (GPL-3.0-or-later)
+
+1 package(s) fail the license policy:
+  parse-cache-control@1.0.1: BSD is not on the allowlist
+
+Remove the dependency, or add a named exception with a reason to scripts/license-policy.json.
+[ELIFECYCLE] Command failed with exit code 1.
+##[error]Process completed with exit code 1.
+Post job cleanup.
+Pruning is unnecessary.
+Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/63df08bc-9481-4f65-8357-fdf305ac53f2' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/license-gate-sandbox/license-gate-sandbox
+Removing SSH command configuration
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Removing HTTP extra header
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Removing includeIf entries pointing to credentials config files
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+includeif.gitdir:/home/runner/work/license-gate-sandbox/license-gate-sandbox/.git.path
+includeif.gitdir:/home/runner/work/license-gate-sandbox/license-gate-sandbox/.git/worktrees/*.path
+includeif.gitdir:/github/workspace/.git.path
+includeif.gitdir:/github/workspace/.git/worktrees/*.path
+[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/license-gate-sandbox/license-gate-sandbox/.git.path
+/home/runner/work/_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config
+[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/license-gate-sandbox/license-gate-sandbox/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-5c9e3c57\-f860\-4cf0\-abb0\-ec380e5308d4\.config
+[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/license-gate-sandbox/license-gate-sandbox/.git/worktrees/*.path
+/home/runner/work/_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config
+[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/license-gate-sandbox/license-gate-sandbox/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-5c9e3c57\-f860\-4cf0\-abb0\-ec380e5308d4\.config
+[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+/github/runner_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config
+[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-5c9e3c57\-f860\-4cf0\-abb0\-ec380e5308d4\.config
+[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+/github/runner_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config
+[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-5c9e3c57\-f860\-4cf0\-abb0\-ec380e5308d4\.config
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Removing credentials config '/home/runner/work/_temp/git-credentials-5c9e3c57-f860-4cf0-abb0-ec380e5308d4.config'
+Cleaning up orphan processes
