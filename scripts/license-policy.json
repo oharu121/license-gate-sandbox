@@ -14,5 +14,11 @@
     "BlueOak-1.0.0",
     "Python-2.0"
   ],
-  "exceptions": []
+  "exceptions": [
+    {
+      "package": "ffmpeg-static",
+      "license": "GPL-3.0-or-later",
+      "reason": "Sandbox test of a named exception."
+    }
+  ]
 }
