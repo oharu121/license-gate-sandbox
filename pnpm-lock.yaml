@@ -164,6 +164,20 @@ settings:
 
 importers:
 
-  .: {}
+  .:
+    dependencies:
+      b:
+        specifier: 2.0.1
+        version: 2.0.1
 
   packages/wrapper: {}
+
+packages:
+
+  b@2.0.1:
+    resolution: {integrity: sha512-JBWAj6f91ocNLbdg1jCGrxHXSWbQDsxgqVmKeO0TellEcq9LCvJ97iWG6p3otCt/v08/hHrWwAB9vNYS9y70IQ==}
+    engines: {node: '>= 0.8.0'}
+
+snapshots:
+
+  b@2.0.1: {}

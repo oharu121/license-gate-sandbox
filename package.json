@@ -7,5 +7,7 @@
   "scripts": {
     "check:licenses": "node scripts/license-check.ts"
   },
-  "dependencies": {}
+  "dependencies": {
+    "b": "2.0.1"
+  }
 }
