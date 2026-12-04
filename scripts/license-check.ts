@@ -4,7 +4,7 @@
  * transitive, carries a license that scripts/license-policy.json does not
  * allow.
  *
- * Reads `pnpm licenses list --json`, which walks the installed tree, so run it
+ * Reads `pnpm -r licenses list --json`, which walks the installed tree, so run it
  * after `pnpm install`. It sees only the packages installed for this platform:
  * a platform-specific optional dependency such as `@img/sharp-libvips-linux-x64`
  * appears on Linux CI and not on macOS, which is why exceptions match a name
@@ -23,7 +23,10 @@ interface LicensedPackage {
   license: string;
 }
 
-const raw = execFileSync("pnpm", ["licenses", "list", "--json"], {
+// `-r` matters in a workspace: without it, pnpm stops at a `workspace:` link and
+// never lists what the linked package depends on, so a GPL package one hop
+// behind a local package passes unseen.
+const raw = execFileSync("pnpm", ["-r", "licenses", "list", "--json"], {
   encoding: "utf8",
   maxBuffer: 64 * 1024 * 1024,
 });
