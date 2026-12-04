@@ -164,6 +164,21 @@ settings:
 
 importers:
 
-  .: {}
+  .:
+    dependencies:
+      '@ffmpeg-installer/linux-x64':
+        specifier: ^4.1.0
+        version: 4.1.0
 
   packages/wrapper: {}
+
+packages:
+
+  '@ffmpeg-installer/linux-x64@4.1.0':
+    resolution: {integrity: sha512-Y5BWhGLU/WpQjOArNIgXD3z5mxxdV8c41C+U15nsE5yF8tVcdCGet5zPs5Zy3Ta6bU7haGpIzryutqCGQA/W8A==}
+    cpu: [x64]
+    os: [linux]
+
+snapshots:
+
+  '@ffmpeg-installer/linux-x64@4.1.0': {}
